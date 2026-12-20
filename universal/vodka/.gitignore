@@ -1,0 +1,45 @@
+/target/
+/dist/
+/Run-Bench.ps1
+node_modules/
+/apps/launcher/src-tauri/target/
+/apps/launcher/dist/
+/launcher/src-tauri/target/
+/launcher/dist/
+
+*.log
+*.part
+*.zip
+*.dll
+*.exe
+*.pdb
+*.dmp
+*.mdmp
+*.rpf
+*.xvd
+*.xs
+
+# Local runtime downloads and game-derived data.
+/D3D12/
+/dlss/
+/fsr/
+/streamline/
+/sdl3-license.txt
+/.cache/
+/cache/
+/data/
+/dumps/
+/game/
+/logs/
+/saves/
+/storage/
+
+# vsanim tool packages (12/12): no byte-code committed
+tools/vsanim/__pycache__/
+tools/vsanim/bt3/__pycache__/
+tools/tests/__pycache__/
+tools/providers/__pycache__/
+tools/blender/__pycache__/
+
+# publish control: local deny folders (local paths)
+tools/publish/local.toml
